@@ -28,7 +28,7 @@ rootCommand.SetAction(parseResult =>
 
 if (Debugger.IsAttached)
 {
-    Runner.Run(6, "test.txt");
+    Runner.Run(1, "test.txt");
     return 0;
 }
 else
